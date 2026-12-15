@@ -1,4 +1,4 @@
-FROM danysk/manjaro-programming-cli-tools:378.20260929.1235
+FROM danysk/manjaro-programming-cli-tools:379.20261212.0711
 COPY wsl.conf /etc/wsl.conf
 USER build
 
